@@ -1,0 +1,93 @@
+{
+  "confidence_floor": 0,
+  "base": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 1.0,
+      "fields_right": 1.0,
+      "causes": {},
+      "by_field": {},
+      "sent_to_review": 0.0,
+      "wrong_documents": 0,
+      "wrong_caught": 0,
+      "accepted": 1000,
+      "wrong_among_accepted": 0
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.0,
+      "fields_right": 0.2832,
+      "causes": {
+        "miscopied": 1681,
+        "invented": 1287,
+        "picked_wrong_item": 494,
+        "wrong_shape": 120,
+        "swapped_field": 2
+      },
+      "by_field": {
+        "name": 998,
+        "expires": 964,
+        "id": 953,
+        "born": 397,
+        "country": 272
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 1000,
+      "wrong_caught": 1000,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 10.7
+  },
+  "adapted": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 1.0,
+      "fields_right": 1.0,
+      "causes": {},
+      "by_field": {},
+      "sent_to_review": 0.0,
+      "wrong_documents": 0,
+      "wrong_caught": 0,
+      "accepted": 1000,
+      "wrong_among_accepted": 0
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.985,
+      "fields_right": 0.997,
+      "causes": {
+        "miscopied": 15
+      },
+      "by_field": {
+        "name": 13,
+        "born": 2
+      },
+      "sent_to_review": 0.015,
+      "wrong_documents": 15,
+      "wrong_caught": 15,
+      "accepted": 985,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 11.5
+  },
+  "comparison": [
+    {
+      "dataset": "known_layouts",
+      "cases": 1000,
+      "before": 1000,
+      "after": 1000,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "dataset": "new_layouts",
+      "cases": 1000,
+      "before": 0,
+      "after": 985,
+      "fixed": 985,
+      "broken": 0
+    }
+  ],
+  "reasons_not_to_ship": []
+}

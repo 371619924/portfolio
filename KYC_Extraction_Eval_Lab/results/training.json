@@ -1,0 +1,9 @@
+{
+  "parameters": 609920,
+  "pretrain_steps": 9000,
+  "pretrain_seconds": 2086,
+  "adapter_parameters": 49152,
+  "adapter_examples": 400,
+  "adapter_seconds": 217,
+  "replay": 0.5
+}

@@ -1,0 +1,106 @@
+{
+  "confidence_floor": 0.9,
+  "base": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 1.0,
+      "fields_right": 1.0,
+      "causes": {},
+      "by_field": {},
+      "sent_to_review": 0.0,
+      "wrong_documents": 0,
+      "wrong_caught": 0,
+      "accepted": 1000,
+      "wrong_among_accepted": 0
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.0,
+      "fields_right": 0.2746,
+      "causes": {
+        "miscopied": 1686,
+        "invented": 1310,
+        "picked_wrong_item": 448,
+        "wrong_shape": 180,
+        "swapped_field": 3
+      },
+      "by_field": {
+        "name": 999,
+        "expires": 969,
+        "id": 953,
+        "born": 430,
+        "country": 276
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 1000,
+      "wrong_caught": 1000,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 9.3
+  },
+  "adapted": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.346,
+      "fields_right": 0.8154,
+      "causes": {
+        "miscopied": 663,
+        "invented": 255,
+        "picked_wrong_item": 5
+      },
+      "by_field": {
+        "expires": 571,
+        "id": 209,
+        "name": 119,
+        "born": 17,
+        "country": 7
+      },
+      "sent_to_review": 0.683,
+      "wrong_documents": 654,
+      "wrong_caught": 651,
+      "accepted": 317,
+      "wrong_among_accepted": 3
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.972,
+      "fields_right": 0.9944,
+      "causes": {
+        "miscopied": 28
+      },
+      "by_field": {
+        "name": 26,
+        "id": 1,
+        "country": 1
+      },
+      "sent_to_review": 0.041,
+      "wrong_documents": 28,
+      "wrong_caught": 28,
+      "accepted": 959,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 8.6
+  },
+  "comparison": [
+    {
+      "dataset": "known_layouts",
+      "cases": 1000,
+      "before": 1000,
+      "after": 346,
+      "fixed": 0,
+      "broken": 654
+    },
+    {
+      "dataset": "new_layouts",
+      "cases": 1000,
+      "before": 0,
+      "after": 972,
+      "fixed": 972,
+      "broken": 0
+    }
+  ],
+  "reasons_not_to_ship": [
+    "known_layouts fell from 100.0% to 34.6%"
+  ]
+}

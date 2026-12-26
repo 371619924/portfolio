@@ -1,0 +1,121 @@
+{
+  "confidence_floor": 0.999,
+  "base": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.292,
+      "fields_right": 0.7766,
+      "causes": {
+        "miscopied": 774,
+        "invented": 338,
+        "wrong_shape": 5
+      },
+      "by_field": {
+        "born": 472,
+        "expires": 351,
+        "id": 166,
+        "name": 119,
+        "country": 9
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 708,
+      "wrong_caught": 708,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.0,
+      "fields_right": 0.014,
+      "causes": {
+        "wrong_shape": 3150,
+        "invented": 1518,
+        "miscopied": 251,
+        "picked_wrong_item": 11
+      },
+      "by_field": {
+        "name": 1000,
+        "born": 1000,
+        "id": 1000,
+        "expires": 1000,
+        "country": 930
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 1000,
+      "wrong_caught": 1000,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 6.6
+  },
+  "adapted": {
+    "known_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.0,
+      "fields_right": 0.0172,
+      "causes": {
+        "wrong_shape": 2325,
+        "invented": 2182,
+        "miscopied": 406,
+        "swapped_field": 1
+      },
+      "by_field": {
+        "name": 1000,
+        "born": 1000,
+        "id": 1000,
+        "expires": 999,
+        "country": 915
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 1000,
+      "wrong_caught": 1000,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "new_layouts": {
+      "cases": 1000,
+      "all_fields_right": 0.0,
+      "fields_right": 0.1348,
+      "causes": {
+        "invented": 2623,
+        "miscopied": 1272,
+        "wrong_shape": 430,
+        "swapped_field": 1
+      },
+      "by_field": {
+        "id": 990,
+        "born": 975,
+        "expires": 968,
+        "name": 894,
+        "country": 499
+      },
+      "sent_to_review": 1.0,
+      "wrong_documents": 1000,
+      "wrong_caught": 1000,
+      "accepted": 0,
+      "wrong_among_accepted": 0
+    },
+    "ms_per_document": 8.2
+  },
+  "comparison": [
+    {
+      "dataset": "known_layouts",
+      "cases": 1000,
+      "before": 292,
+      "after": 0,
+      "fixed": 0,
+      "broken": 292
+    },
+    {
+      "dataset": "new_layouts",
+      "cases": 1000,
+      "before": 0,
+      "after": 0,
+      "fixed": 0,
+      "broken": 0
+    }
+  ],
+  "reasons_not_to_ship": [
+    "known_layouts fell from 29.2% to 0.0%"
+  ]
+}
