@@ -1,0 +1,399 @@
+{
+  "runs": {
+    "act, 10 demos, clean": {
+      "success": 0.723,
+      "each_seed": [
+        0.58,
+        0.72,
+        0.87
+      ],
+      "interval": [
+        0.67,
+        0.771
+      ],
+      "demos_used": [
+        10,
+        10,
+        10
+      ],
+      "reached_stage": [
+        0.88,
+        0.83,
+        0.76,
+        0.72
+      ]
+    },
+    "act, 30 demos, clean": {
+      "success": 0.937,
+      "each_seed": [
+        0.98,
+        0.9,
+        0.93
+      ],
+      "interval": [
+        0.903,
+        0.959
+      ],
+      "demos_used": [
+        30,
+        30,
+        30
+      ],
+      "reached_stage": [
+        0.97,
+        0.97,
+        0.95,
+        0.94
+      ]
+    },
+    "act, 60 demos, clean": {
+      "success": 0.993,
+      "each_seed": [
+        1.0,
+        0.98,
+        1.0
+      ],
+      "interval": [
+        0.976,
+        0.998
+      ],
+      "demos_used": [
+        60,
+        60,
+        60
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        1.0,
+        0.99
+      ]
+    },
+    "act, 60 demos, dropped": {
+      "success": 0.98,
+      "each_seed": [
+        0.94,
+        1.0,
+        1.0
+      ],
+      "interval": [
+        0.957,
+        0.991
+      ],
+      "demos_used": [
+        30,
+        30,
+        30
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.98,
+        0.98
+      ]
+    },
+    "act, 60 demos, raw": {
+      "success": 0.777,
+      "each_seed": [
+        0.71,
+        0.69,
+        0.93
+      ],
+      "interval": [
+        0.726,
+        0.82
+      ],
+      "demos_used": [
+        60,
+        60,
+        60
+      ],
+      "reached_stage": [
+        0.98,
+        0.93,
+        0.8,
+        0.78
+      ]
+    },
+    "act, 60 demos, repaired": {
+      "success": 0.98,
+      "each_seed": [
+        1.0,
+        0.94,
+        1.0
+      ],
+      "interval": [
+        0.957,
+        0.991
+      ],
+      "demos_used": [
+        48,
+        48,
+        48
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.99,
+        0.98
+      ]
+    },
+    "act, 60 demos, steady": {
+      "success": 0.977,
+      "each_seed": [
+        0.97,
+        0.96,
+        1.0
+      ],
+      "interval": [
+        0.953,
+        0.989
+      ],
+      "demos_used": [
+        60,
+        60,
+        60
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.99,
+        0.98
+      ]
+    },
+    "act, 100 demos, clean": {
+      "success": 0.993,
+      "each_seed": [
+        0.99,
+        1.0,
+        0.99
+      ],
+      "interval": [
+        0.976,
+        0.998
+      ],
+      "demos_used": [
+        100,
+        100,
+        100
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        1.0,
+        0.99
+      ]
+    },
+    "diffusion, 10 demos, clean": {
+      "success": 0.697,
+      "each_seed": [
+        0.5,
+        0.84,
+        0.75
+      ],
+      "interval": [
+        0.642,
+        0.746
+      ],
+      "demos_used": [
+        10,
+        10,
+        10
+      ],
+      "reached_stage": [
+        0.94,
+        0.87,
+        0.73,
+        0.7
+      ]
+    },
+    "diffusion, 30 demos, clean": {
+      "success": 0.84,
+      "each_seed": [
+        0.89,
+        0.82,
+        0.81
+      ],
+      "interval": [
+        0.794,
+        0.877
+      ],
+      "demos_used": [
+        30,
+        30,
+        30
+      ],
+      "reached_stage": [
+        0.96,
+        0.96,
+        0.87,
+        0.84
+      ]
+    },
+    "diffusion, 100 demos, clean": {
+      "success": 0.87,
+      "each_seed": [
+        0.86,
+        0.86,
+        0.89
+      ],
+      "interval": [
+        0.827,
+        0.903
+      ],
+      "demos_used": [
+        100,
+        100,
+        100
+      ],
+      "reached_stage": [
+        0.99,
+        0.99,
+        0.92,
+        0.87
+      ]
+    },
+    "step, 10 demos, clean": {
+      "success": 0.353,
+      "each_seed": [
+        0.22,
+        0.36,
+        0.48
+      ],
+      "interval": [
+        0.301,
+        0.409
+      ],
+      "demos_used": [
+        10,
+        10,
+        10
+      ],
+      "reached_stage": [
+        0.88,
+        0.8,
+        0.42,
+        0.35
+      ]
+    },
+    "step, 30 demos, clean": {
+      "success": 0.787,
+      "each_seed": [
+        0.76,
+        0.84,
+        0.76
+      ],
+      "interval": [
+        0.737,
+        0.829
+      ],
+      "demos_used": [
+        30,
+        30,
+        30
+      ],
+      "reached_stage": [
+        0.97,
+        0.96,
+        0.85,
+        0.79
+      ]
+    },
+    "step, 60 demos, clean": {
+      "success": 0.907,
+      "each_seed": [
+        0.87,
+        0.95,
+        0.9
+      ],
+      "interval": [
+        0.868,
+        0.935
+      ],
+      "demos_used": [
+        60,
+        60,
+        60
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.98,
+        0.91
+      ]
+    },
+    "step, 60 demos, steady": {
+      "success": 0.89,
+      "each_seed": [
+        0.78,
+        0.92,
+        0.97
+      ],
+      "interval": [
+        0.85,
+        0.921
+      ],
+      "demos_used": [
+        60,
+        60,
+        60
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.92,
+        0.89
+      ]
+    },
+    "step, 100 demos, clean": {
+      "success": 0.933,
+      "each_seed": [
+        0.94,
+        0.91,
+        0.95
+      ],
+      "interval": [
+        0.899,
+        0.956
+      ],
+      "demos_used": [
+        100,
+        100,
+        100
+      ],
+      "reached_stage": [
+        1.0,
+        1.0,
+        0.98,
+        0.93
+      ]
+    }
+  },
+  "checks": {
+    "late": {
+      "flagged": 30,
+      "right name": 30
+    },
+    "offset": {
+      "flagged": 30,
+      "right name": 30
+    },
+    "pause": {
+      "flagged": 28,
+      "right name": 28,
+      "passed": 2
+    },
+    "frozen": {
+      "flagged": 30,
+      "right name": 30
+    },
+    "failed": {
+      "flagged": 30,
+      "right name": 30
+    },
+    "good": {
+      "passed": 150,
+      "right name": 150
+    }
+  }
+}
