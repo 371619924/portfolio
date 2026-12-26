@@ -1,0 +1,6 @@
+torch
+numpy
+mujoco
+matplotlib
+pytest
+# then: pip install --no-deps gym-aloha==0.1.5   (only its robot model files are used)
