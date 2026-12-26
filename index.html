@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mervyn Clark | Projects</title>
+<meta name="description" content="Projects in robot learning, language models and scientific computing.">
+<style>
+:root{--ink:#17252f;--soft:#51626e;--blue:#1c5fa8;--line:#d5dde2;--red:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:960px;margin:auto;padding:0 24px}
+header{padding-top:56px;padding-bottom:28px}
+h1{font-size:40px;line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:27px;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+p{margin:0 0 16px;max-width:68ch}
+a{color:var(--blue)}
+nav a{margin-right:20px}
+article{padding:44px 0;border-top:1px solid var(--line)}
+.tools{color:var(--soft);font-size:15px}
+figure{margin:26px 0}
+video,img{display:block;width:100%;height:auto}
+video{background:#000}
+.names{display:grid;grid-template-columns:1fr 1fr;font-weight:600;font-size:15px;margin-bottom:8px}
+figcaption{color:var(--soft);font-size:15px;margin-top:8px;max-width:75ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:22px 0}
+th,td{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid var(--line)}
+td:nth-child(n+2),th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+.bad{color:var(--red);font-weight:600}
+footer{padding-top:24px;padding-bottom:56px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<h1>Mervyn Clark</h1>
+<p>Master’s student in AI Engineering at Carnegie Mellon University. I work on machine learning experiments, the data behind them, and the software that runs them.</p>
+<nav><a href="#bimanual">Robot learning</a><a href="#kyc">Language models</a><a href="#research">Research</a><a href="mailto:haoran.031130@gmail.com">Email</a></nav>
+</header>
+<main>
+<article id="bimanual">
+<h2>Bimanual Imitation Lab</h2>
+<p class="tools">Python, PyTorch, MuJoCo, NumPy</p>
+<p>Two simulated robot arms learn to pass a cube from hand to hand by imitating demonstrations. The project compares three learning methods and measures what faulty recordings do to the result.</p>
+<figure>
+<div class="names"><span>Trained on 60 good recordings</span><span>Trained on 60, half of them faulty</span></div>
+<video src="handover.mp4" poster="handover.jpg" autoplay muted loop playsinline controls aria-label="Two simulated robot setups side by side. On the left the arms hand over the cube. On the right they fail."></video>
+<figcaption>The same method (ACT) and the same cube positions on both sides. These three positions were chosen because the right one fails there. Over 100 positions, this pair succeeded 100 and 71 times.</figcaption>
+</figure>
+<p>With half of the recordings faulty, success fell from 99% to 78% over three training runs. Automatic checks found 148 of 150 planted faults in new recordings and flagged none of the 150 good ones. Leaving out what they flagged brought success back to 98%, with only 30 recordings left.</p>
+<figure>
+<img src="bimanual-results.png" alt="Left: success of three methods with 10, 30 and 100 demonstrations. ACT rises from 72% to 99%, one step at a time from 35% to 93%, diffusion policy from 70% to 87%. Right: ACT with half faulty data 78%, faulty ones left out 98%, repaired 98%, all good 99%.">
+<figcaption>Each value is 300 attempts at new cube positions, over three training runs. Bars show 95% intervals over the attempts.</figcaption>
+</figure>
+<p>Limits: simulation only, one task, no cameras, and scripted demonstrations. The diffusion policy was not tuned as far as it could be.</p>
+<p><a data-code="Bimanual_Imitation_Lab" href="Bimanual_Imitation_Lab/README.md">Code, method and full results</a></p>
+</article>
+<article id="kyc">
+<h2>KYC Extraction Eval Lab</h2>
+<p class="tools">Python, PyTorch, LoRA, FastAPI, SQL</p>
+<p>A small GPT, written and trained from scratch, reads five fields from generated onboarding documents. The main work was finding out how it fails and stopping an update that breaks something old.</p>
+<div class="scroll"><table>
+<tr><th>Version</th><th>Known layouts</th><th>New layouts</th></tr>
+<tr><td>First model</td><td>29.2%</td><td>0%</td></tr>
+<tr><td>Rotary position embeddings, more varied data</td><td>100%</td><td>0%</td></tr>
+<tr><td>Adapted with LoRA on 400 new documents</td><td class="bad">34.6%</td><td>97.2%</td></tr>
+<tr><td>Adapted, with old documents mixed in</td><td>100%</td><td>98.5%</td></tr>
+</table></div>
+<p>Each value is the share of 1,000 documents with all five fields right. The third version looks like progress on the new layouts, but it forgot the old ones. A release check on each layout group refused it.</p>
+<p>Limits: a 0.6 million parameter model and short, clean, generated text. Results on real documents would be much worse.</p>
+<p><a data-code="KYC_Extraction_Eval_Lab" href="KYC_Extraction_Eval_Lab/README.md">Code, method and full results</a></p>
+</article>
+<article id="research">
+<h2>Earthquake simulation research</h2>
+<p class="tools">Rundle Research Group, UC Davis. Python, NumPy, SciPy, Matplotlib</p>
+<p>I worked on a slider-block earthquake model and on the data pipeline for observed earthquakes. Building the stress field with an inverse 2D FFT cut one step of the simulation from 90 to 22 seconds.</p>
+<p>Published guide: Rundle, J. B., Ma, H., Swenson, L., et al. <a href="https://doi.org/10.22541/essoar.176636979.90283025/v1">Guide to the Slider Block Earthquake Model Code Documentation and Analysis</a>. ESS Open Archive, December 2025.</p>
+</article>
+</main>
+<footer><a href="mailto:haoran.031130@gmail.com">haoran.031130@gmail.com</a></footer>
+<script>
+// On GitHub Pages, point the code links at the repository that holds this page.
+var h = location.hostname.match(/^(.+)\.github\.io$/), repo = location.pathname.split('/')[1];
+if (h) document.querySelectorAll('[data-code]').forEach(function (a) {
+  a.href = 'https://github.com/' + h[1] + '/' + (repo && repo.indexOf('.') < 0 ? repo : h[1] + '.github.io') + '/tree/main/' + a.dataset.code;
+});
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { var v = document.querySelector('video'); v.autoplay = false; v.pause(); }
+</script>
+</body>
+</html>
